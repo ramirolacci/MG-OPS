@@ -32,7 +32,7 @@
       <td width="50%" align="center">
         <b>🏬 Sucursales & Tiendas</b><br/>
         <sub>Auditoría bromatológica y supervisión operativa en locales</sub><br/><br/>
-        <img src="public/screenshots/Screenshot_1.png" alt="Vista Sucursales y Tiendas" width="100%" />
+        <img src="public/screenshots/Screenshot_5.png" alt="Vista Sucursales y Tiendas" width="100%" />
       </td>
       <td width="50%" align="center">
         <b>🛠️ Herramientas Digitales</b><br/>
@@ -52,6 +52,8 @@ Acceso unificado para el seguimiento y aseguramiento de calidad en toda la red d
 
 - **🛡️ Auditoría de Locales:** Control bromatológico, cumplimiento de estándares de manipulación de alimentos, temperaturas de horneado, presentación de producto en vitrinas y auditorías comerciales.
 - **📋 Supervisoría de Sucursales:** Gestión de apertura y cierre, control de asistencia, turnos de personal, novedades de tienda y verificación de la calidad de servicio.
+- **📅 Planificación:** Planificación semanal, horarios de visita y objetivos de supervisoras.
+- **💼 Proceso Gerencial:** Control de procesos, supervisión gerencial y seguimiento operativo en locales comerciales.
 
 ### 🛠️ Herramientas Operativas
 Suite de utilidades para potenciar la productividad y comunicación en los puntos de venta:
@@ -65,9 +67,49 @@ Suite de utilidades para potenciar la productividad y comunicación en los punto
 
 - **Fondo Tecnológico & Cyber-Grid:** Estética oscura inmersiva con cuadrícula técnica, efectos de iluminación sutiles (*glow*) por módulo y partículas.
 - **Navegación Dinámica Fluida:** Cambio instantáneo entre vistas con animaciones optimizadas y retroalimentación sonora sutil mediante Web Audio API.
-- **Atajos de Teclado Operativos:** Acceso ultra veloz a módulos y herramientas mediante teclas numéricas (`1` y `2`).
+- **Atajos de Teclado Operativos:** Acceso ultra veloz a módulos y herramientas mediante teclas numéricas (`1`, `2`, `3` y `4`).
 - **Diseño Adaptativo Premium:** Interfaz responsive optimizada tanto para estaciones de escritorio en oficinas centrales como para dispositivos móviles en tienda.
 - **Open Graph Ready:** Metadatos y banners de vista previa optimizados para compartir enlaces enriquecidos en WhatsApp y canales de mensajería interna.
+
+---
+
+## 🚀 Instalación y Puesta en Marcha
+
+Sigue estos pasos para clonar y ejecutar el proyecto en tu entorno local:
+
+### 1. Requisitos Previos
+- **[Node.js](https://nodejs.org/)** (v18.0 o superior recomendado)
+- **[pnpm](https://pnpm.io/)** (gestor de paquetes recomendado) o **npm**
+
+### 2. Clonar el Repositorio
+```bash
+git clone https://github.com/tu-usuario/mg-ops.git
+cd mg-ops
+```
+
+### 3. Instalar Dependencias
+Utilizando `pnpm`:
+```bash
+pnpm install
+```
+*(o si utilizas npm: `npm install`)*
+
+### 4. Servidor de Desarrollo
+Inicia el entorno de desarrollo local con recarga rápida (HMR):
+```bash
+pnpm dev
+```
+La aplicación quedará disponible en `http://localhost:5173/` (o el puerto que asigne Vite).
+
+### 5. Compilación para Producción
+Para generar los archivos listos para despliegue en la carpeta `dist/`:
+```bash
+pnpm build
+```
+Puedes previsualizar el build generado localmente con:
+```bash
+pnpm preview
+```
 
 ---
 
