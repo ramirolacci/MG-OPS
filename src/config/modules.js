@@ -55,6 +55,35 @@ export const APP_CONFIG = {
       image: "./planificacion.png",
       status: "ONLINE",
       type: "calendar"
+    },
+    {
+      id: "procesogerencial",
+      title: "Proceso Gerencial",
+      badgeText: "GESTIÓN GERENCIAL",
+      subtitle: "CONTROL DE PROCESOS, SUPERVISIÓN GERENCIAL Y GESTIÓN OPERATIVA",
+      url: "https://migusto.com.ar/operaciones/procesogerencial/",
+      target: "_self",
+      accentColor: "#38bdf8", // Celeste / Azul
+      accentBg: "rgba(56, 189, 248, 0.15)",
+      accentBorder: "rgba(56, 189, 248, 0.4)",
+      image: "./supervisoria.png",
+      status: "ONLINE",
+      type: "briefcase"
+    },
+    {
+      id: "tiendaspropias",
+      title: "Tiendas Propias",
+      badgeText: "TABLERO DE GESTIÓN",
+      subtitle: "VENTAS, RENTABILIDAD, DELIVERY, PERSONAL Y OPERACIÓN DE TIENDAS PROPIAS",
+      url: "https://migusto.com.ar/operaciones/tiendaspropias/",
+      target: "_self",
+      accentColor: "#e11d48", // Carmesí Mi Gusto
+      accentBg: "rgba(225, 29, 72, 0.15)",
+      accentBorder: "rgba(225, 29, 72, 0.4)",
+      image: "./tiendaspropias.jpeg",
+      status: "ONLINE",
+      type: "dashboard",
+      pin: "4102"
     }
   ],
 
